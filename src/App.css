@@ -1,0 +1,54 @@
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:rgba(12,10,9,.75);backdrop-filter:blur(14px);border-bottom:1px solid #d4af6a33}
+nav a{cursor:pointer;margin:0 14px;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;color:#cfc3ac;transition:.3s;position:relative}
+nav a:hover,nav a.on{color:var(--gold)}
+nav a.on::after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--gold)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);cursor:pointer;letter-spacing:.06em}
+.pill{border:1px solid var(--gold);padding:7px 18px;border-radius:30px}.hi{color:var(--gold)}
+main{min-height:100vh}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 40%,#2a1d12,#0c0a09 70%)}
+.herotxt{text-align:center;z-index:2;padding:0 20px}
+.herotxt p{color:var(--gold);font-size:.85rem}
+.herotxt h1{font-size:clamp(4.5rem,13vw,11rem);line-height:1;background:linear-gradient(120deg,#f5e2b0,#d4af6a,#8a6a2c,#f5e2b0);background-size:300%;-webkit-background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300%}}
+.herotxt h4{font-size:1.6rem;font-weight:400;font-style:italic;margin:6px 0 30px;color:#cfc3ac}
+.float{position:absolute;width:clamp(90px,15vw,210px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 20px 60px #000;cursor:pointer;z-index:1}
+.btns button,.auth button{margin:0 8px}
+.gold,.ghost{padding:14px 34px;border-radius:40px;font:500 .85rem 'Jost';letter-spacing:.15em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.gold{background:var(--gold);color:#1a1208;border:none}.gold:hover{transform:translateY(-3px);box-shadow:0 10px 30px #d4af6a55}
+.ghost{background:none;border:1px solid var(--gold);color:var(--gold)}.ghost:hover{background:#d4af6a22}
+.marquee{position:absolute;bottom:0;width:100%;overflow:hidden;white-space:nowrap;border-top:1px solid #d4af6a33;padding:14px 0;color:var(--gold);letter-spacing:.3em;font-size:.8rem}
+.marquee div{display:inline-block;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.page{padding:130px 5vw 80px;max-width:1400px;margin:auto}
+.ptitle{font-size:clamp(2.6rem,6vw,4.6rem);text-align:center;font-weight:400}.ptitle b{color:var(--gold);font-style:italic}
+.sub{text-align:center;color:#a99d88;margin:8px 0 28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px 0 40px}
+.chips button{background:none;border:1px solid #d4af6a55;color:#cfc3ac;padding:8px 20px;border-radius:30px;cursor:pointer;font:400 .85rem 'Jost';transition:.3s}
+.chips button:hover,.chips button.on{background:var(--gold);color:#1a1208}.chips.big button{font-size:1rem;padding:11px 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px}
+.card{background:var(--card);border:1px solid #d4af6a22;border-radius:20px;padding:26px 22px;text-align:center;cursor:pointer;transition:border .3s,box-shadow .3s}
+.card:hover{border-color:var(--gold);box-shadow:0 20px 50px #d4af6a1f}
+.imgwrap{width:190px;height:190px;margin:-6px auto 14px}
+.imgwrap img,.ovimg{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 15px 40px #000}
+.tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:6px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}.dot.v{background:#3ec46d}.dot.n{background:#e04b3a}
+.card h3{font-size:1.5rem;margin-bottom:6px}.card p{color:#a99d88;font-size:.9rem;line-height:1.5;margin-bottom:12px}.card small{color:var(--gold);font-size:.75rem}
+.ov{position:fixed;inset:0;z-index:100;background:radial-gradient(circle,#3a2616,#0a0706 75%);display:grid;place-items:center;overflow:hidden;cursor:pointer}
+.ovtitle{position:absolute;font-size:clamp(5rem,16vw,15rem);white-space:nowrap;color:var(--gold);pointer-events:none}
+.ovimg{position:absolute;width:min(46vh,40vw);height:min(46vh,40vw);box-shadow:0 30px 100px #000;border:4px solid var(--gold)}
+.ring{position:absolute;width:min(70vh,64vw);height:min(70vh,64vw);border:1px dashed #d4af6a66;border-radius:50%;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.ing{position:absolute;z-index:3}
+.ing span{display:block;transform:translate(-50%,-50%);background:#d4af6a;color:#1a1208;padding:9px 20px;border-radius:30px;font-weight:500;white-space:nowrap;box-shadow:0 10px 30px #000a;animation:fl 3s ease-in-out infinite}
+@keyframes fl{50%{translate:0 -12px}}
+.ovinfo{position:absolute;bottom:5vh;text-align:center;max-width:560px;padding:0 20px}
+.ovinfo em{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem}.ovinfo h2{font-size:2.6rem}.ovinfo p{color:#cfc3ac}
+.x{position:absolute;top:26px;right:30px;width:46px;height:46px;border-radius:50%;background:none;border:1px solid var(--gold);color:var(--gold);font-size:1.1rem;cursor:pointer;z-index:5}.x:hover{background:var(--gold);color:#000}
+.lead{max-width:780px;margin:30px auto;text-align:center;font-size:1.2rem;line-height:1.9;color:#cfc3ac}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;margin-top:50px}
+.stats div{border:1px solid #d4af6a44;border-radius:20px;padding:34px;text-align:center}.stats h3{font-size:3.4rem;color:var(--gold)}
+.authwrap{display:grid;place-items:center;min-height:100vh}
+.auth{width:min(420px,92vw);background:var(--card);border:1px solid #d4af6a44;border-radius:24px;padding:42px;display:flex;flex-direction:column;gap:16px;text-align:center}
+.auth h2{font-size:2.4rem;color:var(--gold)}
+.auth input{background:#0c0a09;border:1px solid #d4af6a44;border-radius:12px;padding:14px;color:var(--tx);font:inherit;outline:none}.auth input:focus{border-color:var(--gold)}
+.auth small{color:var(--gold);cursor:pointer}.err{color:#e86a5a;font-size:.85rem}
+footer{text-align:center;padding:30px;color:#7d7363;border-top:1px solid #d4af6a22;font-size:.85rem}
+@media(max-width:850px){nav{flex-wrap:wrap;gap:8px;justify-content:center}nav a{margin:0 7px;font-size:.75rem}.float{opacity:.5!important}}
